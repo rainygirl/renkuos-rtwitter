@@ -3,7 +3,7 @@
 [English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 Opens X (x.com) in its own window on Haiku, using
-[R Chromium](https://github.com/rainygirl/haiku-rchromium-x86) without the
+[R Chromium](https://github.com/rainygirl/renkuos-rchromium-x86) without the
 browser toolbar. No Qt needed.
 
 ![R Twitter on Haiku](docs/screenshot.png)

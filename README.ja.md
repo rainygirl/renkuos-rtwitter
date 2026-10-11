@@ -3,7 +3,7 @@
 [English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 Haiku で X(x.com)を専用ウィンドウで開くアプリです。
-[R Chromium](https://github.com/rainygirl/haiku-rchromium-x86) をブラウザのツールバーなしで
+[R Chromium](https://github.com/rainygirl/renkuos-rchromium-x86) をブラウザのツールバーなしで
 起動します。Qt は不要です。
 
 ![Haiku の R Twitter](docs/screenshot.png)
