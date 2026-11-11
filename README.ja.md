@@ -33,9 +33,9 @@ make install        # デスクトップと Deskbar -> Applications に R Twitte
 
 注意: ウィンドウを閉じると x.com のログインは保持されません。
 
-## AI 利用の告知
+## AI の利用について
 
-R Twitter の一部は AI コーディングツール(Anthropic の Claude)の支援を受けて開発しました。
+R Twitter の一部は AI コーディングツール (Anthropic の Claude) の支援を受けて開発しました。
 すべてのコードは作者がレビューし、テストしています。
 
 ## ライセンス
