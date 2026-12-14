@@ -68,5 +68,4 @@ Parts of R Twitter were developed with the assistance of AI coding tools
 ## License
 
 MIT. The Twitter logo in `assets/` is Apache 2.0 (see `assets/NOTICE`); Twitter
-and its bird logo are trademarks of their owner. Development notes are in
-[AGENTS.md](AGENTS.md).
+and its bird logo are trademarks of their owner.

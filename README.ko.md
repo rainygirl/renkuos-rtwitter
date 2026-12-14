@@ -47,4 +47,4 @@ R Twitter의 일부는 AI 코딩 도구(Anthropic Claude)의 도움을 받아 �
 ## 라이선스
 
 MIT. `assets/`의 Twitter 로고는 Apache 2.0입니다(`assets/NOTICE` 참고). Twitter와 새 로고는
-해당 소유자의 상표입니다. 개발 기록은 [AGENTS.md](AGENTS.md)에 있습니다.
+해당 소유자의 상표입니다.

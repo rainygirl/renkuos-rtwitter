@@ -47,4 +47,4 @@ R Twitter の一部は AI コーディングツール (Anthropic の Claude) の
 ## ライセンス
 
 MIT。`assets/` の Twitter ロゴは Apache 2.0 です(`assets/NOTICE` を参照)。Twitter と鳥のロゴは
-その所有者の商標です。開発メモは [AGENTS.md](AGENTS.md) にあります。
+その所有者の商標です。
