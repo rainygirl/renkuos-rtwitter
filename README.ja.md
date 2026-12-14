@@ -22,6 +22,12 @@ pkgman install rtwitter        # rchromium_x86(約 200 MB)も一緒に入りま�
 `pkgman add-repo` が `Operation not supported` で失敗する場合、そのイメージの
 ネットワークキットに TLS がありません。`http://pkgman.rainygirl.com/x86_gcc2` を使ってください。
 
+または 1 行のコマンドでも入れられます。アーキテクチャに合うリポジトリを自動で選びます ([説明](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ja.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- rtwitter
+```
+
 ## ソースからインストール
 
 R Chromium が先にインストールされている必要があります。Haiku のマシンで:
